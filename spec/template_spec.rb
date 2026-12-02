@@ -13,11 +13,11 @@ describe Day1::Main do
   context 'when using the real data' do
     let(:puzzle) { DayX::Main.new(input) }
     it 'returns the answer to part 1' do
-      expect(puzzle.part1).to eq
+      expect(puzzle.part1).to eq nil
     end
 
     it 'returns the answer to part 2' do
-      expect(puzzle.part2).to eq
+      expect(puzzle.part2).to eq nil
     end
   end
 end
