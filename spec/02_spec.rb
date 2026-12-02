@@ -23,6 +23,13 @@ describe Day2::Main do
       end
     end
 
+    context 'when rearranging the instructions' do
+      it 'returns a better order of instructions' do
+        puzzle.new_instructions(%w[r r y b r y b])
+        expect(puzzle.rearranged_instructions).to eq(%w[r r b b y y])
+      end
+    end
+
     it 'finds the expected distances for the input' do
       expect(puzzle.all_distances).to eq([1, 3, 6, 1, 5])
     end
@@ -51,6 +58,14 @@ describe Day2::Main do
 
   end
 
+  context 'using different test inputs' do
+    let(:puzzle) { Day2::Main.new('rybryb') }
+
+    it 'gets the total distances for the input' do
+      expect(puzzle.part2).to eq(32)
+    end
+  end
+
   context 'when using the real data' do
     let(:puzzle) { Day2::Main.new(input) }
     it 'returns the answer to part 1' do
@@ -58,7 +73,7 @@ describe Day2::Main do
     end
 
     it 'returns the answer to part 2' do
-      expect(puzzle.part2).to eq nil
+      expect(puzzle.part2).to eq 6241
     end
   end
 end
