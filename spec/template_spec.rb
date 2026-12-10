@@ -1,8 +1,8 @@
 require 'rspec'
 require_relative 'spec_helper'
-require_relative '../template/main'
+require_relative '../0X/main'
 
-describe Day1::Main do
+describe DayX::Main do
   let(:input) { File.read('./0X/input.txt').strip }
   let(:test_input) { File.read('./spec/fixtures/0X.txt').strip }
 
