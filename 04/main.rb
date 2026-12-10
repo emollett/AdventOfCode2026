@@ -30,13 +30,17 @@ module Day4
       end
     end
 
+    def calculate_as_one_barcode
+      @parsed_input.join("")
+    end
+
     def part1
       calculate_all_barcodes
       @instructions
     end
 
     def part2
-      nil
+      shortest_set_length(calculate_as_one_barcode)
     end
   end
 end
